@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AngelStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Angels/AngelStats.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+DisplayName = "Dominique"
+Summary = "Would rather help than harm.
+Faster, floats longer."
+RunSpeed = 600.0
+Acceleration = 4200.0
+Braking = 2600.0
+GlideFallSpeed = 180.0
+MaxStamina = 100.0
+Hair = Color(0.13, 0.16, 0.45, 1)
+HairUnderside = Color(0.96, 0.55, 0.7, 1)
+HairLength = 64.0
+Accent = Color(0.45, 0.74, 0.93, 1)
+Heart = Color(0.2, 0.55, 0.95, 1)

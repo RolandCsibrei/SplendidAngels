@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AngelStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Angels/AngelStats.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+DisplayName = "Lulu"
+Summary = "Follows her own vision.
+More stamina, stops on the spot."
+RunSpeed = 480.0
+Acceleration = 3000.0
+Braking = 4800.0
+GlideFallSpeed = 240.0
+MaxStamina = 130.0
+Hair = Color(0.96, 0.93, 0.82, 1)
+HairUnderside = Color(0.86, 0.81, 0.66, 1)
+HairLength = 22.0
+Accent = Color(0.8, 0.64, 0.27, 1)
+Heart = Color(1, 0.45, 0.66, 1)
