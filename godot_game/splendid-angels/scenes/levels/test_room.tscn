@@ -1,0 +1,152 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/World/TestRoom.cs" id="1"]
+[ext_resource type="Script" path="res://src/World/Block.cs" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/angels/angel.tscn" id="3"]
+
+[node name="TestRoom" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Blocks" type="Node2D" parent="."]
+
+[node name="LeftWall" type="StaticBody2D" parent="Blocks"]
+position = Vector2(-60, -900)
+script = ExtResource("2")
+Size = Vector2(60, 1900)
+
+[node name="LongRun" type="StaticBody2D" parent="Blocks"]
+position = Vector2(0, 900)
+script = ExtResource("2")
+Size = Vector2(2600, 100)
+
+[node name="Step1" type="StaticBody2D" parent="Blocks"]
+position = Vector2(900, 780)
+script = ExtResource("2")
+Size = Vector2(260, 40)
+OneWay = true
+
+[node name="Step2" type="StaticBody2D" parent="Blocks"]
+position = Vector2(1240, 660)
+script = ExtResource("2")
+Size = Vector2(260, 40)
+OneWay = true
+
+[node name="Step3" type="StaticBody2D" parent="Blocks"]
+position = Vector2(1580, 540)
+script = ExtResource("2")
+Size = Vector2(320, 40)
+OneWay = true
+
+[node name="ShaftLeft" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2200, -500)
+script = ExtResource("2")
+Size = Vector2(60, 1260)
+
+[node name="ShaftFloor" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2600, 900)
+script = ExtResource("2")
+Size = Vector2(260, 100)
+
+[node name="ShaftRight" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2800, -260)
+script = ExtResource("2")
+Size = Vector2(60, 1160)
+
+[node name="Ledge1" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2570, 770)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge2" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2260, 640)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge3" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2570, 510)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge4" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2260, 380)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge5" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2570, 250)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge6" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2260, 120)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge7" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2570, -10)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge8" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2260, -140)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Ledge9" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2570, -260)
+script = ExtResource("2")
+Size = Vector2(230, 24)
+OneWay = true
+
+[node name="Lookout" type="StaticBody2D" parent="Blocks"]
+position = Vector2(2860, -260)
+script = ExtResource("2")
+Size = Vector2(520, 60)
+
+[node name="WideGapFarSide" type="StaticBody2D" parent="Blocks"]
+position = Vector2(4080, -200)
+script = ExtResource("2")
+Size = Vector2(700, 60)
+
+[node name="WayDown1" type="StaticBody2D" parent="Blocks"]
+position = Vector2(4980, 60)
+script = ExtResource("2")
+Size = Vector2(300, 40)
+OneWay = true
+
+[node name="WayDown2" type="StaticBody2D" parent="Blocks"]
+position = Vector2(5380, 320)
+script = ExtResource("2")
+Size = Vector2(300, 40)
+OneWay = true
+
+[node name="Landing" type="StaticBody2D" parent="Blocks"]
+position = Vector2(4400, 900)
+script = ExtResource("2")
+Size = Vector2(2000, 100)
+
+[node name="RightWall" type="StaticBody2D" parent="Blocks"]
+position = Vector2(6400, -900)
+script = ExtResource("2")
+Size = Vector2(60, 1900)
+
+[node name="NarrowGapA" type="StaticBody2D" parent="Blocks"]
+position = Vector2(5500, 780)
+script = ExtResource("2")
+Size = Vector2(120, 120)
+
+[node name="NarrowGapB" type="StaticBody2D" parent="Blocks"]
+position = Vector2(5760, 780)
+script = ExtResource("2")
+Size = Vector2(120, 120)
+
+[node name="Angel" parent="." instance=ExtResource("3")]
+position = Vector2(200, 900)

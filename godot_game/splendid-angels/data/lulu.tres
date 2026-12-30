@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AngelStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/Angels/AngelStats.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "lulu"
+XpRate = 1.25
+Skills = PackedStringArray("sewing", "violin", "ink")
+Animal = "kiwi"
+AnimalName = "Kiwi"
+Instrument = "violin"
+PaintsInColour = false
+Glasses = true
+Coat = Color(0.95, 0.92, 0.84, 1)
+Trousers = Color(0.2, 0.19, 0.24, 1)
+DisplayName = "Lulu"
+Summary = "Follows her own vision.
+More stamina, learns faster.
+Sewing, violin and ink, with Kiwi the cat."
+RunSpeed = 480.0
+Acceleration = 3000.0
+Braking = 4800.0
+GlideFallSpeed = 240.0
+MaxStamina = 130.0
+Hair = Color(0.96, 0.93, 0.82, 1)
+HairUnderside = Color(0.86, 0.81, 0.66, 1)
+HairLength = 22.0
+Accent = Color(0.8, 0.64, 0.27, 1)
+Heart = Color(1, 0.45, 0.66, 1)
