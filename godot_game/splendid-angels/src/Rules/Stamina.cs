@@ -33,6 +33,8 @@ public sealed class Stamina
         return Current > 0f;
     }
 
+    public void Refill() => Current = Max;
+
     public void Recover(float perSecond, float seconds) =>
         Current = MathF.Min(Max, Current + perSecond * seconds);
 }

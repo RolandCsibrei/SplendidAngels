@@ -1,8 +1,7 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://src/Angels/AngelController.cs" id="1"]
 [ext_resource type="Script" path="res://src/Angels/AngelVisual.cs" id="2"]
-[ext_resource type="Script" path="res://src/World/LookAheadCamera.cs" id="3"]
 [ext_resource type="Resource" path="res://data/lulu.tres" id="4"]
 
 [sub_resource type="CapsuleShape2D" id="body"]
@@ -20,9 +19,3 @@ shape = SubResource("body")
 [node name="Visual" type="Node2D" parent="."]
 script = ExtResource("2")
 Stats = ExtResource("4")
-
-[node name="Camera" type="Camera2D" parent="."]
-position = Vector2(0, -160)
-position_smoothing_enabled = true
-position_smoothing_speed = 8.0
-script = ExtResource("3")

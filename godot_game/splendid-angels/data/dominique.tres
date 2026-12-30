@@ -4,9 +4,20 @@
 
 [resource]
 script = ExtResource("1")
+Id = "dominique"
+XpRate = 1.0
+Skills = PackedStringArray("piano", "red", "blue", "green")
+Animal = "bruno"
+AnimalName = "Bruno"
+Instrument = "piano"
+PaintsInColour = true
+Glasses = false
+Coat = Color(0.55, 0.78, 0.94, 1)
+Trousers = Color(0.93, 0.94, 0.97, 1)
 DisplayName = "Dominique"
 Summary = "Would rather help than harm.
-Faster, floats longer."
+Faster, floats longer.
+Piano and pencils, with Bruno the corgi."
 RunSpeed = 600.0
 Acceleration = 4200.0
 Braking = 2600.0
@@ -15,5 +26,5 @@ MaxStamina = 100.0
 Hair = Color(0.13, 0.16, 0.45, 1)
 HairUnderside = Color(0.96, 0.55, 0.7, 1)
 HairLength = 64.0
-Accent = Color(0.45, 0.74, 0.93, 1)
+Accent = Color(0.98, 0.78, 0.3, 1)
 Heart = Color(0.2, 0.55, 0.95, 1)

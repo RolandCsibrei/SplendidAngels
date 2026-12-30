@@ -4,9 +4,20 @@
 
 [resource]
 script = ExtResource("1")
+Id = "lulu"
+XpRate = 1.25
+Skills = PackedStringArray("sewing", "violin", "ink")
+Animal = "kiwi"
+AnimalName = "Kiwi"
+Instrument = "violin"
+PaintsInColour = false
+Glasses = true
+Coat = Color(0.95, 0.92, 0.84, 1)
+Trousers = Color(0.2, 0.19, 0.24, 1)
 DisplayName = "Lulu"
 Summary = "Follows her own vision.
-More stamina, stops on the spot."
+More stamina, learns faster.
+Sewing, violin and ink, with Kiwi the cat."
 RunSpeed = 480.0
 Acceleration = 3000.0
 Braking = 4800.0

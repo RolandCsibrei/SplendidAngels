@@ -1,23 +1,22 @@
 using Godot;
 using SplendidAngels.Angels;
-using SplendidAngels.Ui;
 
 namespace SplendidAngels.World;
 
-/// <summary>Grey-box room for milestone 1: long run, tall shaft and wide gap.</summary>
+/// <summary>Grey room for tuning how the angels move. Open it in the editor and press F6.</summary>
 public partial class TestRoom : Node2D
 {
     [Export] public float FallLimit { get; set; } = 1500f;
 
     private AngelController _angel = null!;
-    private Hud _hud = null!;
     private bool _anonymous;
 
     public override void _Ready()
     {
         _angel = GetNode<AngelController>("Angel");
-        _hud = GetNode<Hud>("Hud");
-        _hud.Angel = _angel;
+        var camera = new GameCamera { Target = _angel };
+        AddChild(camera);
+        camera.Jump();
         _angel.Become(GameState.Of(this).Chosen);
     }
 
@@ -39,11 +38,10 @@ public partial class TestRoom : Node2D
         {
             _anonymous = !_anonymous;
             _angel.GetNode<AngelVisual>("Visual").Anonymous = _anonymous;
-            _hud.Anonymous = _anonymous;
         }
-        else if (@event.IsActionPressed("back_to_choice"))
+        else if (@event.IsActionPressed("pause"))
         {
-            GetTree().ChangeSceneToFile("res://scenes/ui/character_select.tscn");
+            GameState.Of(this).Go("ui/title");
         }
     }
 }
