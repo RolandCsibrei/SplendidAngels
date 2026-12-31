@@ -4,7 +4,26 @@ A 2D action game for Windows and Mac. Play as Lulu or Dominique and free a city 
 
 There are 10 missions and 3 boss fights in three districts. Lulu brings the streets back in black-and-white ink and Dominique in full colour, and the ending shows the city you made.
 
-## Run it
+## Download
+
+| Mac | Windows |
+| --- | --- |
+| [Download for Mac](https://github.com/RolandCsibrei/SplendidAngels/releases/latest/download/SplendidAngels-Mac.zip) | [Download for Windows](https://github.com/RolandCsibrei/SplendidAngels/releases/latest/download/SplendidAngels-Windows.zip) |
+| Apple silicon and Intel, macOS 11 or newer | 64-bit Windows |
+
+You do not need Godot or .NET to play. All versions are on the [releases page](https://github.com/RolandCsibrei/SplendidAngels/releases).
+
+**Open it on a Mac.** The app is not notarised by Apple, so macOS blocks it the first time:
+
+1. Unzip the file and try to open Splendid Angels. Close the warning.
+2. Open System Settings, choose Privacy & Security, and scroll down to Open Anyway.
+3. Click Open Anyway, then confirm with Open. After that it opens with a double-click.
+
+Apple describes these steps in [Safely open apps on your Mac](https://support.apple.com/en-us/102445). Only do this for a copy you downloaded from this page.
+
+**Open it on Windows.** Unzip the whole folder, keep the files together, and run `SplendidAngels.exe`. Windows may warn about an unknown publisher. If it does, choose More info and then Run anyway.
+
+## Run it from the source
 
 You need Godot 4.8 .NET and a .NET SDK, version 10 or newer. Import `godot_game/splendid-angels/project.godot` in Godot and press Play.
 
@@ -48,4 +67,4 @@ dotnet test tests/SplendidAngels.Tests
 
 ## Export
 
-Install the export templates in Godot, then use Project > Export. The Windows and Mac presets are ready. The Mac app is not notarised, so macOS asks before opening it on another computer.
+Install the export templates in Godot, then use Project > Export. The Windows and Mac presets are ready. For the download links above, zip the builds as `SplendidAngels-Mac.zip` and `SplendidAngels-Windows.zip` and attach both to a new GitHub release. The links always point to the latest release.
